@@ -38,7 +38,7 @@
 
 ### Option 1 — Download the EXE (recommended)
 
-1. Go to the [**Releases**](https://github.com/YOUR_USERNAME/Patch_My_PC_Home_Updater/releases) page
+1. Go to the [**Releases**](https://github.com/scitboss/Patch_My_PC_Home_Updater/releases) page
 2. Download the latest `Patch_My_PC_Home_Updater.exe`
 3. Double-click to run — **no installation required** ✅
 
